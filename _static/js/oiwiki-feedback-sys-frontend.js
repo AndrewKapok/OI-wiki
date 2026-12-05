@@ -1,4 +1,4 @@
-sessionStorage.setItem("commitHash", "e46d3cb05fa86a700da7b3025402153402c9efca"); // commit hash injected here, see: scripts/pre-build/install-feedback-sys-frontend
+sessionStorage.setItem("commitHash", "2b7a98e10b6ae6a1196a8a392d4dbc34925172e5"); // commit hash injected here, see: scripts/pre-build/install-feedback-sys-frontend
 
 function matchColor() {
   const palettle = localStorage.getItem("/.__palette");
